@@ -45,10 +45,10 @@ SELECT, WHERE, ORDER BY, GROUP BY, HAVING, aggregate functions, INNER JOIN, LEFT
 
 ## How to Run
 1. Open MySQL Workbench.
-2. Run `database/01_create_database.sql`.
-3. Run `database/02_create_tables.sql`.
-4. Run `database/03_insert_data.sql`.
-5. Run queries from `database/04_analysis_queries.sql`.
+2. Run 01_create_database.sql
+3. Run 02_create_tables.sql
+4. Run 03_insert_data.sql
+5. Run 04_analysis_queries.sql
 
 Run the scripts in the order listed above.
 
